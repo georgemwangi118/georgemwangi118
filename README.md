@@ -42,8 +42,8 @@ from customer-facing apps to the APIs and integrations behind them.
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,java,python&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,vue,tailwind,materialui,html,css&theme=dark" alt="Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,laravel,php&theme=dark" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,materialui,html,css&theme=dark" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel,php&theme=dark" alt="Backend" /><br/>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&theme=dark" alt="Data" /><br/>
   <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,jira&theme=dark" alt="Cloud & tools" />
 </p>
@@ -67,7 +67,7 @@ Uncomment this section once you have 2–4 polished public repos. Use this forma
 
 - Backend architecture and API design for financial systems
 - Cloud infrastructure and delivery automation on AWS
-- Shipping polished, open-source side projects in TypeScript and Spring Boot
+- Shipping polished, open-source side projects with Next.js, NestJS and Spring Boot
 
 ## 🤝 Let's Connect
 
