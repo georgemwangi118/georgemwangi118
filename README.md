@@ -2,83 +2,80 @@
 
 <img src="assets/github-banner.png" alt="George Murigi Mwangi — Full-Stack Software Engineer" width="100%" />
 
-# George Murigi Mwangi
+# Hi, I'm George Murigi Mwangi 👋
 
-### Full-Stack Software Engineer
+### Full-Stack Software Engineer · Fintech & Digital Banking
 
-**Fintech · Enterprise Systems · Web & Mobile Development**
+I build secure, scalable web and mobile products for banking and financial services —
+from customer-facing apps to the APIs and integrations behind them.
 
-Building secure, scalable digital solutions that solve real-world problems.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-mwangi-47057215b/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1E1B4B?style=for-the-badge&logo=vercel&logoColor=white)](https://georgemwangi.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-312E81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/georgemwangi118)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-mwangi-47057215b/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1E1B4B?style=for-the-badge&logo=netlify&logoColor=white)](https://georgemwangi.netlify.app/)
+![Location](https://img.shields.io/badge/Nairobi-Kenya-312E81?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Open to opportunities](https://img.shields.io/badge/Open_to-Opportunities-16A34A?style=for-the-badge)
 
 </div>
 
 ---
 
-## About Me
+## 🧑‍💻 About Me
 
-I'm a Full-Stack Software Engineer with 6+ years of experience designing, developing, and maintaining web and mobile applications, with a focus on banking and financial services.
+- 💼 **6+ years** building web and mobile applications, most recently in **banking and financial services**
+- 🏦 Currently a **Software Developer at a microfinance bank** in Nairobi, working on digital banking and Banking-as-a-Service
+- 🔁 Comfortable across the full SDLC — requirements, design, implementation, deployment, and production support
+- 👀 Code reviewer and mentor; I care about clean, maintainable code and sensible standards
+- 🎓 BSc Computer Science (Rongo University) · Microsoft Leap Apprentice (2023)
 
-I work across the software development lifecycle—from building responsive user interfaces and mobile experiences to designing backend services, REST APIs, database structures, and third-party integrations.
+## 🚀 What I've Worked On
 
-I'm particularly interested in fintech, enterprise systems, scalable backend architecture, and products that make complex processes easier for people.
+| Area | What I do |
+|---|---|
+| **Digital Banking** | Customer-facing Internet Banking and Mobile Banking apps in React and React Native |
+| **Banking-as-a-Service** | Backend APIs that let partners integrate with core banking services |
+| **Payments & Onboarding** | Integrations with payment platforms and digital identity / KYC providers |
+| **Lending** | Loan automation workflows that digitise the lending process |
+| **Transport Tech** | Passenger, queue-management and conductor apps for PSV Saccos, published on Google Play |
 
-## Core Skills
+> Most of my professional work lives in private repositories. I share only code I'm authorised to make public.
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,python&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,vue,tailwind,materialui,html,css&theme=dark" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,laravel,php&theme=dark" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&theme=dark" alt="Data" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,jira&theme=dark" alt="Cloud & tools" />
+</p>
 
 | Area | Technologies |
 |---|---|
-| **Languages** | TypeScript, JavaScript, Java, Python |
-| **Frontend** | React, Vue, HTML5, CSS3, Tailwind CSS, Material UI |
 | **Mobile** | React Native, Expo |
-| **Backend** | Node.js, Express.js, Java Spring Boot, PHP, Laravel, Lumen |
-| **Databases** | PostgreSQL, MySQL, MongoDB |
-| **Cloud & Tools** | AWS, Docker, Firebase, Git, Jira |
-| **Engineering** | REST API design, authentication, integrations, CI/CD, Agile, SDLC |
+| **Engineering** | REST API design, authentication & authorisation, third-party integrations, CI/CD, Agile |
 
-## Areas of Experience
+<!--
+## 📌 Featured Projects
 
-- **Digital banking:** Internet banking and mobile banking applications.
-- **Banking-as-a-Service:** Backend APIs and partner integrations.
-- **Payment integrations:** Connecting applications with external payment services.
-- **Digital onboarding:** Integrating identity verification and onboarding services.
-- **Business platforms:** Loan automation and transport management systems.
-- **Full-stack delivery:** Requirements, implementation, deployment, and production support.
+Uncomment this section once you have 2–4 polished public repos. Use this format:
 
-## Selected Work
+| Project | Description | Stack |
+|---|---|---|
+| [project-name](https://github.com/georgemwangi118/project-name) | One line on what it does and why it's interesting. [Live demo](https://...) | React · Node.js · PostgreSQL |
+-->
 
-The following are representative areas of work from my professional experience. Some production systems are private or proprietary, so I share only information and code that I'm authorized to make public.
+## 🌱 Currently Focused On
 
-- **Mobile & Internet Banking** — Customer-facing digital banking experiences.
-- **Banking-as-a-Service APIs** — Services supporting partner integrations.
-- **Loan Automation** — Digital workflows supporting lending processes.
-- **Transport Management** — Web and mobile applications for transport operations.
-- **Multi-Church Management** — A platform concept for managing church operations.
+- Backend architecture and API design for financial systems
+- Cloud infrastructure and delivery automation on AWS
+- Shipping polished, open-source side projects in TypeScript and Spring Boot
 
-> Visit my public repositories for code samples, experiments, and projects that can be shared openly.
+## 🤝 Let's Connect
 
-## Currently Interested In
-
-- Building reliable, maintainable software systems.
-- Improving backend architecture and API design.
-- Developing useful web and mobile products.
-- Cloud infrastructure and delivery automation.
-- Collaborating on meaningful software projects.
-
-## Let's Connect
-
-I'm always glad to connect with other developers, exchange ideas, and explore interesting software projects.
-
-- **LinkedIn:** [george-mwangi-47057215b](https://www.linkedin.com/in/george-mwangi-47057215b/)
-- **Portfolio:** [georgemwangi.netlify.app](https://georgemwangi.netlify.app/)
-- **GitHub:** [@georgemwangi118](https://github.com/georgemwangi118)
-
----
+I'm happy to talk fintech, backend architecture, or mobile development — or to collaborate on interesting projects.
+The quickest way to reach me is on [LinkedIn](https://www.linkedin.com/in/george-mwangi-47057215b/).
 
 <div align="center">
 
-*Thanks for visiting my profile.*
+*Thanks for stopping by!* ⭐
 
 </div>
